@@ -1,5 +1,6 @@
 ## Copyright and Licensing
 Unless stated otherwise, all original code in this repository was written by me and is owned by me.
+My original code is licensed under the MIT License (see [LICENSE](LICENSE)).
 Third party libraries and assets are excluded from this and remain subject to their respective licenses:
 
 1. cytoscape.min.js - Cytoscape.js library (https://github.com/cytoscape/cytoscape.js)
