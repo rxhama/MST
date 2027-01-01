@@ -1,13 +1,3 @@
-## Copyright and Licensing
-Unless stated otherwise, all original code in this repository was written by me and is owned by me.
-My original code is licensed under the MIT License (see [LICENSE](LICENSE)).
-Third party libraries and assets are excluded from this and remain subject to their respective licenses:
-
-1. cytoscape.min.js - Cytoscape.js library (https://github.com/cytoscape/cytoscape.js)
-
-2. Icons in assets/ folder - See in [Third Party Assets](#third-party-assets)
-
-
 ## Requirements
 
 This system requires Node.js and NPM (Node Package Manager) to be installed:
@@ -35,6 +25,7 @@ In your system's terminal, navigate to the project folder and run the following 
 npm install
 ```
 
+
 ## Run
 
 Once installation process is done, anytime you want to launch the project, just follow the instructions in this section.
@@ -55,6 +46,7 @@ If you want to run tests, navigate to project folder and run:
 ```
 npm test
 ```
+
 
 ## User guide and tips
 Most of the UI and system is self-explanatory and easy to use. Here are some things worth nothing:
@@ -79,6 +71,16 @@ and drag, or alternatively hold SHIFT or CTRL and click nodes to select/unselect
 
 - In the graph creation page, to create edges, only 2 nodes must be selected (look at bullet point above this), and then add edge button must be pressed.
 To delete elements (nodes or edges), once again select all elememts you want to delete then press the '-' button.
+
+
+## Copyright and Licensing
+Unless stated otherwise, all original code in this repository was written by me and is owned by me.
+My original code is licensed under the MIT License (see [LICENSE](LICENSE)).
+Third party libraries and assets are excluded from this and remain subject to their respective licenses:
+
+1. cytoscape.min.js - Cytoscape.js library (https://github.com/cytoscape/cytoscape.js)
+
+2. Icons in assets/ folder - See in [Third Party Assets](#third-party-assets)
 
 
 ## Third Party Assets
