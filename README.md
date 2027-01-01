@@ -2,7 +2,7 @@ The entire contents of this repository is written and belongs to me, except for 
 
 1. cytoscape.min.js - Cytoscape.js library (https://github.com/cytoscape/cytoscape.js)
 
-2. Icons in assets/ folder - Were taken from Flaticon (https://www.flaticon.com/free-icons/media-control) 
+2. Icons in assets/ folder - See in [Third Part Assets](#third-party-assets)
 
 
 ## Requirements
@@ -76,3 +76,13 @@ and drag, or alternatively hold SHIFT or CTRL and click nodes to select/unselect
 
 - In the graph creation page, to create edges, only 2 nodes must be selected (look at bullet point above this), and then add edge button must be pressed.
 To delete elements (nodes or edges), once again select all elememts you want to delete then press the '-' button.
+
+
+## Third Part Assets
+All assets were taken from [Flaticon](https://www.flaticon.com/free-icons/media-control):
+- Back icon by [nawicon](https://www.flaticon.com/free-icon/back_4211379)
+- Beginning icon by [nawicon](https://www.flaticon.com/free-icon/rewind_4211391)
+- End icon by [nawicon](https://www.flaticon.com/free-icon/fast-forward_4211386)
+- Next icon by [nawicon](https://www.flaticon.com/free-icon/next_4211373)
+- Pause icon by [nawicon](https://www.flaticon.com/free-icon/pause_4211362)
+- Play icon by [nawicon](https://www.flaticon.com/free-icon/play_4211344)
