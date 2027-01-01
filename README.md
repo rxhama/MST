@@ -2,7 +2,7 @@ The entire contents of this repository is written and belongs to me, except for 
 
 1. cytoscape.min.js - Cytoscape.js library (https://github.com/cytoscape/cytoscape.js)
 
-2. Icons in assets/ folder - See in [Third Part Assets](#third-party-assets)
+2. Icons in assets/ folder - See in [Third Party Assets](#third-party-assets)
 
 
 ## Requirements
@@ -78,7 +78,7 @@ and drag, or alternatively hold SHIFT or CTRL and click nodes to select/unselect
 To delete elements (nodes or edges), once again select all elememts you want to delete then press the '-' button.
 
 
-## Third Part Assets
+## Third Party Assets
 All assets were taken from [Flaticon](https://www.flaticon.com/free-icons/media-control):
 - Back icon by [nawicon](https://www.flaticon.com/free-icon/back_4211379)
 - Beginning icon by [nawicon](https://www.flaticon.com/free-icon/rewind_4211391)
