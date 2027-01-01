@@ -79,7 +79,7 @@ To delete elements (nodes or edges), once again select all elememts you want to 
 
 
 ## Third Party Assets
-All assets were taken from [Flaticon](https://www.flaticon.com/free-icons/media-control):
+All assets were taken from [Flaticon](https://www.flaticon.com/):
 - Back icon by [nawicon](https://www.flaticon.com/free-icon/back_4211379)
 - Beginning icon by [nawicon](https://www.flaticon.com/free-icon/rewind_4211391)
 - End icon by [nawicon](https://www.flaticon.com/free-icon/fast-forward_4211386)
